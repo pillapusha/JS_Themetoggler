@@ -1,0 +1,112 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+/* dark class */
+
+
+.dark {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(15, 15, 15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.dark .box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25em;
+    transition: all ease-in 0.25s;
+}
+
+.dark .box i{
+    color: rgb(222, 134, 47);
+    font-weight: 550px;
+    transition: all ease-in 0.25s;
+    animation: bounce linear 0.8s;
+}
+@keyframes bounce{
+    0%,100%{
+        transform: translateY(0px);
+    }
+    50%{
+        transform: translateY(-130px);
+    }
+}
+.dark .box button{
+    padding: 8px 20px;
+    background: rgb(220, 230, 129);
+    box-shadow: 2px solid #eee;
+    color: black;
+    font-weight: 550;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all ease-in 0.25s;
+    
+}
+.dark .box p{
+    font-weight: 550;
+}
+.dark .box button:active{
+    scale: 0.9;
+}
+
+
+/*Light class*/
+
+
+.light {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(36, 236, 247);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.light .box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25em;
+    transition: all ease-in 0.25s;
+}
+
+.light .box i{
+    color: black;
+    font-weight: 550px;
+    transition: all ease-in 0.25s;
+    animation: bounce infinite 1s;
+}
+@keyframes bounce{
+    0%,100%{
+        transform: translateY(0px);
+    }
+    50%{
+        transform: translateY(-130px);
+    }
+}
+.light .box button{
+    padding: 8px 20px;
+    background: rgb(202, 227, 103);
+    box-shadow: 2px solid #eee;
+    color: black;
+    font-weight: 550;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all ease-in 0.25s;
+    
+}
+.light .box p{
+    font-weight: 550;
+}
+.light .box button:active{
+    scale: 0.9;
+}
